@@ -3,7 +3,7 @@
 | date | 2026-12-24T09:00:00+07:00 |
 | title | Dart records, dan patterns |
 | group | 3C |
-| sorts | 1 |
+| sorts | 3 |
 | terms | "programing" |
 | owner | Sabrina Aulia Hafazah |
 | description | Penjelasan dart records dan patterns |
